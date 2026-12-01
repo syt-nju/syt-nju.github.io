@@ -12,7 +12,7 @@ I am a post-training algorithm engineer at Tencent FiT (Financial Technology), w
 
 - Small models for high-traffic production pipelines (reranking, entity retrieval, and tool calling)
 - System One / Jev-like decision models: post-training, calibration, and low-latency serving
-- Multi-turn agent RL and reproducible evaluation workflows
+- Post-training RL algorithms and multi-turn agent training
 
 ## Experience
 
