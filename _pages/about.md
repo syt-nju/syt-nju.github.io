@@ -6,54 +6,36 @@ author_profile: true
 classes: home
 ---
 
-I am a post-training algorithm engineer at Tencent FiT (Financial Technology), which I joined full-time after completing my bachelor's degree in Artificial Intelligence at Nanjing University (2022-2026). I am interested in building reliable AI systems that connect model capability with real-world deployment.
+I am a post-training algorithm engineer at Tencent FiT (Financial Technology), which I joined full-time after completing my B.Eng. in Artificial Intelligence at Nanjing University (2022–2026). I work at the intersection of post-training algorithms, agent tool use, and reliable evaluation systems.
 
 ## Focus
 
-- Agent training and tool-use behavior
-- Post-training with reinforcement learning
-- Practical AI engineering 
+- Agent training and multi-turn tool-use behavior
+- Post-training with reinforcement learning and calibration
+- Practical AI engineering and reproducible experiment workflows
 
-## Selected Experience
+## Experience
 
-### Tencent FiT, Post-Training Algorithm Engineer
+### Tencent FiT — Post-Training Algorithm Engineer
+*July 2025 – Present (Intern → Full-time) · Shenzhen, China*
 
-*July 2025 - Present*
+- **NeoData Financial Data Service**: Main model contributor to NeoData, turning user queries into retrieval over licensed financial data via entity extraction and MCP tool calls. Iterate on small models for entity retrieval/ranking and tool calling; serves tens of millions of DAU as the sole financial data provider for Yuanbao and a core data interface for WorkBuddy.
+- **Fin-Multiturn Financial Search Agent**: Extended `verl` in H2 2025 for multi-turn tool-use RL over 79 MCP tools on Qwen3-30B-A3B, combining multi-turn SFT, rejection fine-tuning, process-aware RL, and asynchronous query-aware context compression; surpassed DeepSeek V3.2 on FinSearchComp under the same business tool setting.
 
-**NeoData Financial Data Service**
+### Huawei — Algorithm Engineer Intern
+*December 2024 – May 2025 · Nanjing, China*
 
-- Main model contributor to NeoData, Tencent FiT's financial data service that turns user queries into retrieval over large-scale licensed financial data through financial entity extraction and MCP tool calls.
-- Iterate on the pipeline's small models for financial entity retrieval and ranking, and for financial tool selection and calling. NeoData serves tens of millions of daily active users, is the sole financial data provider for Yuanbao, one of the main financial data interfaces for WorkBuddy, and supplies data capabilities to many other financial businesses.
+- **DeepSeek-R1 Reproduction**: Introduced DAPO and a high-reward-variance dynamic prompt sampler into the internal RL training framework to mitigate mid-training collapse, extending stable training steps by roughly one third.
 
-**Fin-Multiturn Financial Search Agent**
+## Selected Projects & Open Source
 
-- One of the main contributors. In the second half of 2025, before mature agent training frameworks were available, extended verl to support multi-turn tool-use training for a financial search agent.
-- Trained a Qwen3-30B-A3B policy with multi-turn SFT, rejection fine-tuning, and process-aware RL; it surpassed DeepSeek V3.2 on FinSearchComp under the same business tool setting.
+- **[jev](https://github.com/syt-nju/jev)**: Evaluation suite, Chinese transfer experiments, autoresearch fine-tuning protocol, and P800 `vLLM-Kunlun` serving plugin for System One / Kev decision models.
+- **[my_cursor](https://github.com/syt-nju/my_cursor)**: Shared Cursor / Claude Code agent workflows, including `blog-to-html` (powering [Visual Reading](/visual-reading/)) and the `experiment-comparison` skill.
+- **[Slay2Agent](https://github.com/syt-nju/Slay2Agent)**: Train-free LLM agent with three-layer offline-updated memory for *Slay the Spire 2*.
+- **Upstream PRs (2025)**: Merged fixes in [`verl#3034`](https://github.com/verl-project/verl/pull/3034) *(Aug 2025)* and [`TRL#3336`](https://github.com/huggingface/trl/pull/3336) *(Apr 2025)*. More details on [Projects](/projects/).
 
-### Huawei, Algorithm Engineer Intern
+## Writing & Notes
 
-*December 2024 - May 2025*
-
-**DeepSeek-R1 Reproduction**
-
-- Worked on the team's DeepSeek-R1 reproduction, where long RL runs suffered training collapse: reward dropped sharply mid-training and the model began producing incoherent output.
-- Introduced DAPO into the team's internal RL training framework and added a dynamic sampler that prioritizes prompts with high reward variance, extending the number of stable training steps by about one third.
-
-## Selected Projects
-
-### [Slay2Agent](https://github.com/syt-nju/Slay2Agent)
-
-A train-free agent framework that drives a cloud LLM to autonomously play *Slay the Spire 2* through the STS2MCP REST API—no screen reading, no local model training. Strategy knowledge accumulates across runs via a three-layer memory system (in-context history, a read-only skill library, and an oracle) that is updated offline from full game traces.
-
-### [myTorch](https://github.com/syt-nju/myTorch)
-
-A NumPy-based neural network framework that mimics parts of the PyTorch experience. It uses operator overloading to enter the computation graph, manages the graph lifecycle during backpropagation, and emphasizes reusable abstractions in the core design.
-
-### Open Source Fixes
-
-- Fixed a checkpoint-saving bug in the DAPO trainer of `verl` and contributed the patch upstream.
-- Identified and fixed a typing issue in the `GRPO` trainer of `TRL`.
-
-## Writing
-
-I use writing to organize newly learned material, capture temporary ideas from work, and reflect on experiences that changed my understanding. Selected long-form posts are indexed on the [Writing](/writing/) page, and interactive paper/blog breakdowns live in [Visual Reading](/visual-reading/).
+- **[Writing](/writing/)**: Curated Chinese technical posts (860+ followers, 550k+ reads) covering System One / Kev, RL algorithms, and training frameworks.
+- **[Visual Reading](/visual-reading/)**: Standalone interactive HTML breakdowns of papers and engineering blogs.
+- **[Reading List](/reading-list/)**: Original papers and blogs worth revisiting.

@@ -4,38 +4,32 @@ permalink: /projects/
 author_profile: true
 ---
 
-## myTorch
+## [jev](https://github.com/syt-nju/jev)
 
-**Repository:** [github.com/syt-nju/myTorch](https://github.com/syt-nju/myTorch)
+An engineering, evaluation, and post-training toolkit for System One / Jev-like decision models (such as [Kev](https://github.com/jaredpalmer/kev) and [AutoJev](https://github.com/denis-pplx/autojev)).
 
-`myTorch` is a NumPy-based neural network framework designed to reproduce a streamlined PyTorch-like workflow while keeping the implementation compact and readable.
+- Built a task evaluation suite (`bench/`), general-capability regression guardrails (`train/geneval.py`), and pre-registered cross-question transfer benchmarks on Chinese datasets (`train/cjtransfer.py`).
+- Adapted Kev's autoresearch workflow into a lightweight fine-tuning comparison protocol (`protocols/query_cls.md`) with fixed budgets, single-temperature calibration constraints, and record-clustered paired bootstrap tests.
+- Implemented a `vLLM-Kunlun` serving plugin with an external FP32 `PointerHead`, FastAPI gateway, and concurrency benchmarking scripts for Kunlunxin P800 (`deploy/p800_vllm/`).
 
-### What I built
+## [my_cursor](https://github.com/syt-nju/my_cursor)
 
-- Operator overloading for tensor-style user interaction
-- Automatic entry into the computation graph during forward execution
-- Graph lifecycle management during backpropagation
-- Reusable abstractions built from base classes and decorators
+My reusable agent workflow repository shared across Cursor and Claude Code (commands, skills, rules, and hooks under a unified `.agent/` source of truth).
 
-### Why it matters
+- **[blog-to-html](https://github.com/syt-nju/my_cursor/blob/main/.agent/commands/blog-to-html.md)**: the command that generates every standalone interactive HTML breakdown on my [Visual Reading](/visual-reading/) page.
+- **[experiment-comparison](https://github.com/syt-nju/my_cursor/tree/main/.agent/skills/experiment-comparison)**: an agent skill inspired by Kev's autoresearch discipline, enforcing per-task experiment protocols, tunable whitelists, confound checks, and single-read test evaluation.
 
-This project strengthened my understanding of code modularity, improved my engineering sense for building reusable abstractions, and gave me a much more concrete grasp of the details behind backpropagation.
+## [Slay2Agent](https://github.com/syt-nju/Slay2Agent)
+
+A train-free agent framework that drives a cloud LLM to autonomously play *Slay the Spire 2* through the STS2MCP REST API—no screen reading and no local model training. Strategy knowledge accumulates across runs via a three-layer memory system (in-context history, a read-only skill library, and an oracle) updated offline from full game traces.
+
+## [myTorch](https://github.com/syt-nju/myTorch)
+
+A compact NumPy-based neural network framework reproducing a streamlined PyTorch-like workflow: operator overloading for automatic computation-graph construction, backpropagation graph lifecycle management, and clean reusable abstractions.
 
 ## Open Source Contributions
 
-### verl
+Early upstream contributions submitted and merged in 2025:
 
-- Fixed a bug in the DAPO trainer where confusing step semantics prevented checkpoints from being saved automatically.
-- Contributed the fix upstream and merged it into the main branch.
-
-### TRL
-
-- Identified and fixed a type-annotation issue in the `GRPO` trainer.
-- Used the contribution process to improve correctness in a commonly used post-training codebase.
-
-## What I Like Building
-
-- LLM agents with clear tool-use behavior
-- Evaluation systems that make model iteration reliable
-- Training and post-training pipelines with strong feedback loops
-- Small but well-structured infrastructure for experimentation
+- **`verl`** — [[recipe] fix: checkpoint in last step might be ignored to save in dapo](https://github.com/verl-project/verl/pull/3034) *(Merged Aug 2025)*: fixed a step-semantics bug in the DAPO trainer that caused the final checkpoint to be skipped during automatic saving.
+- **`TRL`** — [Fix type hint in `_generate_and_score_completions`](https://github.com/huggingface/trl/pull/3336) *(Merged Apr 2025)*: fixed a type-annotation bug in the `GRPO` trainer.

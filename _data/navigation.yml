@@ -3,9 +3,6 @@ main:
   - title: "Home"
     url: /
 
-  - title: "Experience"
-    url: /experience/
-
   - title: "Projects"
     url: /projects/
 
@@ -17,6 +14,3 @@ main:
 
   - title: "Reading List"
     url: /reading-list/
-
-  - title: "About"
-    url: /about/

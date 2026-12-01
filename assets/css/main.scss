@@ -72,11 +72,18 @@
 
 .reading-card__icon {
   flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   width: 32px;
   height: 32px;
   border-radius: 6px;
   margin-top: 0.1em;
-  background-color: mix($border-color, $background-color, 40%);
+  background-color: mix($primary-color, $background-color, 12%);
+  color: $primary-color;
+  font-size: 0.9em;
+  font-weight: 700;
+  user-select: none;
 }
 
 .reading-card__body {
