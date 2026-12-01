@@ -1,18 +1,18 @@
 ---
 permalink: /
 title: "Yuteng Shen"
-excerpt: "Post-training algorithm engineer at Tencent FiT, focused on agent training, post-training, evaluation, and reliable model systems."
+excerpt: "Post-training algorithm engineer at Tencent FiT, working on high-traffic small models (reranking, tool calling), System One / Jev-like decision models, and agent RL."
 author_profile: true
 classes: home
 ---
 
-I am a post-training algorithm engineer at Tencent FiT (Financial Technology), which I joined full-time after completing my B.Eng. in Artificial Intelligence at Nanjing University (2022–2026). I work at the intersection of post-training algorithms, agent tool use, and reliable evaluation systems.
+I am a post-training algorithm engineer at Tencent FiT (Financial Technology), which I joined full-time after completing my B.Eng. in Artificial Intelligence at Nanjing University (2022–2026). Day to day, I mainly build small post-trained models—rerankers, entity retrieval, and tool-calling models—for high-traffic production pipelines. Because serving large traffic under tight latency budgets demands both strong semantic judgment and calibrated probabilities, my work naturally extends to **System One / Jev-like decision models** alongside multi-turn agent RL.
 
 ## Focus
 
-- Agent training and multi-turn tool-use behavior
-- Post-training with reinforcement learning and calibration
-- Practical AI engineering and reproducible experiment workflows
+- Small models for high-traffic production pipelines (reranking, entity retrieval, and tool calling)
+- System One / Jev-like decision models: post-training, calibration, and low-latency serving
+- Multi-turn agent RL and reproducible evaluation workflows
 
 ## Experience
 
