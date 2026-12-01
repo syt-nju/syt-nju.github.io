@@ -56,4 +56,4 @@ A NumPy-based neural network framework that mimics parts of the PyTorch experien
 
 ## Writing
 
-I use writing to organize newly learned material, capture temporary ideas from work, and reflect on experiences that changed my understanding. Over time, this site will collect the notes that best reflect how I learn, think, and build.
+I use writing to organize newly learned material, capture temporary ideas from work, and reflect on experiences that changed my understanding. Selected long-form posts are indexed on the [Writing](/writing/) page, and interactive paper/blog breakdowns live in [Visual Reading](/visual-reading/).
