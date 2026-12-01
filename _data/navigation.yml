@@ -9,14 +9,14 @@ main:
   - title: "Projects"
     url: /projects/
 
+  - title: "Writing"
+    url: /writing/
+
   - title: "Visual Reading"
     url: /visual-reading/
 
   - title: "Reading List"
     url: /reading-list/
-
-  - title: "Writing"
-    url: /writing/
 
   - title: "About"
     url: /about/
