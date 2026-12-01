@@ -19,8 +19,8 @@ I am a post-training algorithm engineer at Tencent FiT (Financial Technology), w
 ### Tencent FiT — Post-Training Algorithm Engineer
 *July 2025 – Present (Intern → Full-time) · Shenzhen, China*
 
-- **NeoData Financial Data Service**: Main model contributor to NeoData, turning user queries into retrieval over licensed financial data via entity extraction and MCP tool calls. Iterate on small models for entity retrieval/ranking and tool calling; serves tens of millions of DAU as the sole financial data provider for Yuanbao and a core data interface for WorkBuddy.
-- **Fin-Multiturn Financial Search Agent**: Extended `verl` in H2 2025 for multi-turn tool-use RL over 79 MCP tools on Qwen3-30B-A3B, combining multi-turn SFT, rejection fine-tuning, process-aware RL, and asynchronous query-aware context compression; surpassed DeepSeek V3.2 on FinSearchComp under the same business tool setting.
+- **NeoData Financial Data Service**: Train and iterate on most of the small models along NeoData's main pipeline (entity retrieval, reranking, and MCP tool calling) under tight latency budgets. The service handles **30M–50M daily requests** (peaking at 49.8M) as the sole financial data provider for Yuanbao and a core data interface for WorkBuddy.
+- **Fin-Multiturn Financial Search Agent**: Core contributor. Extended `verl` in H2 2025 for multi-turn tool-use RL before mature agent frameworks were available; trained a Qwen3-30B-A3B search agent with multi-turn SFT and process-aware RL that surpassed DeepSeek V3.2 on FinSearchComp under the same tool setting.
 
 ### Huawei — Algorithm Engineer Intern
 *December 2024 – May 2025 · Nanjing, China*
