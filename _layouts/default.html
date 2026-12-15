@@ -2,31 +2,23 @@
 layout: compress
 ---
 
-{% include base_path %}
 {% assign document_lang = page.lang | default: site.locale %}
 
 <!doctype html>
-<html lang="{{ document_lang | escape }}" class="no-js">
+<html lang="{{ document_lang | escape }}" data-theme="dark">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
 
   <body{% if page.classes %} class="{{ page.classes | join: ' ' }}"{% endif %}>
-
-    {% include browser-upgrade.html %}
     {% include masthead.html %}
 
-    {{ content }}
+    <main class="site-main">
+      {{ content }}
+    </main>
 
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
+    {% include footer.html %}
     {% include scripts.html %}
-
   </body>
 </html>
