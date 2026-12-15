@@ -12,16 +12,16 @@ During my B.Eng. in Artificial Intelligence at Nanjing University, I spent 2022�
 
 ## What I'm Thinking About
 
-As AI gets stronger, I am increasingly focused on **auto-research**—using AI to explore solution spaces for real tasks far more efficiently (see my write-up on [Kev & experiment protocols](https://zhuanlan.zhihu.com/p/2110569161231431269) and the [`experiment-comparison`](https://github.com/syt-nju/my_cursor/tree/main/.agent/skills/experiment-comparison) workflow).
+As models get stronger, I am increasingly focused on **auto-research**—automating the propose / verify / memory / curation loop to explore solution spaces for real tasks far more efficiently (see my write-up on [auto-research decomposition & lightweight workflows](https://zhuanlan.zhihu.com/p/2113758593115747513)).
 
-My current bet is that **the highest-leverage human effort in solving a task belongs in iteratively building the verification and evaluation loop**: catching reward or metric hacking early, and steadily pulling proxy metrics closer to an often abstract real-world goal (genuine SOTA on the task). Alongside that, I keep thinking about how humans and AI should collaborate to do better research and solve hard problems.
+My current bet is that **the highest-leverage human effort belongs in iteratively building the verification loop**: catching reward or metric hacking early, using hard gates plus a few core objectives to push toward the Pareto frontier, and steadily pulling proxy metrics closer to an abstract real-world goal (genuine SOTA on the task). Alongside that, I keep thinking about how humans and AI should divide labor—favoring lightweight `git + skills` workflows over rigid harnesses—to do better research together.
 
 ## Selected Writing
 
 - **[做业务和做学术的差别](https://zhuanlan.zhihu.com/p/2015533502347625010)** *(Mar 2026)* — Controlled ablations vs. end-to-end product metrics.
 - **[工作价值观 v.s. 学生价值观](https://zhuanlan.zhihu.com/p/1982479217628299773)** *(Dec 2025)* — Shifting priorities after moving from campus into industry.
-- **[开源 Jev-like 方案 Kev：架构、训练校准与实验设计](https://zhuanlan.zhihu.com/p/2110569161231431269)** *(Nov 2026)* — Probing Jev, Kev's bilinear pointer design, calibration ablations, and auto-research protocols.
-- **[为什么在线 RFT 达不到 RLVR 的效果？负样本是关键](https://zhuanlan.zhihu.com/p/1941603697311342965)** *(Aug 2025)* — Why online RFT overfits positives while RLVR relies on negative samples to generalize.
+- **[Auto research 形式化拆解和轻量实现方案](https://zhuanlan.zhihu.com/p/2113758593115747513)** *(Dec 2026)* — Breaking auto-research into propose / verify / memory / curation, with hard-gate verification and lightweight `git + skills` workflows.
+- **[开源 Jev-like 方案 Kev：架构、训练校准与实验设计](https://zhuanlan.zhihu.com/p/2110569161231431269)** *(Nov 2026)* — Probing Jev, Kev's bilinear pointer design, calibration ablations, and cross-question transfer.
 
 <p class="section-more">860+ followers and 550k+ reads on Zhihu. <a href="{{ '/writing/' | relative_url }}">All writing &rarr;</a></p>
 

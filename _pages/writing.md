@@ -16,6 +16,7 @@ Selected Chinese posts from [Zhihu](https://www.zhihu.com/people/42-3-45-43/post
 
 ## Technical Posts
 
+- **[Auto research 形式化拆解和轻量实现方案](https://zhuanlan.zhihu.com/p/2113758593115747513)** *(Dec 2026)* — Breaking auto-research into propose / verify / memory / curation, with hard-gate verification and lightweight `git + skills` workflows.
 - **[开源 Jev-like 方案 Kev：架构、训练校准与实验设计](https://zhuanlan.zhihu.com/p/2110569161231431269)** *(Nov 2026)* — Probing Jev, Kev's bilinear pointer design, calibration ablations, and cross-question transfer.
 - **[skill -> RL 训练](https://zhuanlan.zhihu.com/p/2037941987878425494)** *(May 2026)* — Folding reusable agent skills into post-training without letting the skill library bloat.
 - **[AREAL & verl 框架对比与 Agent 训练中的 rollout 优化问题](https://zhuanlan.zhihu.com/p/1962627256875750808)** *(Oct 2025)* — Comparing GPU utilization and async rollout design across AREAL and verl.
