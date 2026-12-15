@@ -1,0 +1,41 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ site.title | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ '/' | absolute_url }}" rel="alternate" type="text/html"/>
+  <id>{{ '/' | absolute_url }}</id>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <author>
+    <name>{{ site.author.name | default: site.title | xml_escape }}</name>
+    {% if site.author.email %}<email>{{ site.author.email | xml_escape }}</email>{% endif %}
+  </author>
+{% assign entries = site.data.visual_reading.entries | sort: "date" | reverse %}
+{% for item in entries %}
+  {% assign item_url = '/files/visual-reading/' | append: item.slug | append: '/' | absolute_url %}
+  <entry>
+    <title>{{ item.title | xml_escape }}</title>
+    <link href="{{ item_url }}" rel="alternate" type="text/html"/>
+    <id>{{ item_url }}</id>
+    <published>{{ item.date | date: "%Y-%m-%dT00:00:00+08:00" }}</published>
+    <updated>{{ item.date | date: "%Y-%m-%dT00:00:00+08:00" }}</updated>
+    {% if item.topic %}<category term="{{ item.topic | xml_escape }}"/>{% endif %}
+    {% if item.source_type %}<category term="{{ item.source_type | xml_escape }}"/>{% endif %}
+    <summary type="html">{{ 'Visualized reading: ' | append: item.title | xml_escape }}{% if item.source_url %} ({{ item.source_url | xml_escape }}){% endif %}</summary>
+  </entry>
+{% endfor %}
+{% for post in site.posts limit:20 %}
+  {% assign post_url = post.url | absolute_url %}
+  <entry>
+    <title>{{ post.title | xml_escape }}</title>
+    <link href="{{ post_url }}" rel="alternate" type="text/html"/>
+    <id>{{ post_url }}</id>
+    <published>{{ post.date | date_to_xmlschema }}</published>
+    <updated>{{ post.modified | default: post.date | date_to_xmlschema }}</updated>
+    <summary type="html">{{ post.excerpt | strip_html | xml_escape }}</summary>
+  </entry>
+{% endfor %}
+</feed>

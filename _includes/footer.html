@@ -1,8 +1,9 @@
 <footer class="site-footer">
   <span>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</span>
   <span class="site-footer__links">
-    {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
-    {% if site.author.zhihu %}{% if site.author.github %} &middot; {% endif %}<a href="{{ site.author.zhihu }}">Zhihu</a>{% endif %}
+    <a href="{{ '/reading-list/' | relative_url }}">Reading List</a>
+    {% if site.author.github %} &middot; <a href="https://github.com/{{ site.author.github }}">GitHub</a>{% endif %}
+    {% if site.author.zhihu %} &middot; <a href="{{ site.author.zhihu }}">Zhihu</a>{% endif %}
     {% if site.author.email %} &middot; <a href="mailto:{{ site.author.email }}">Email</a>{% endif %}
     &middot; <a href="{% if site.atom_feed.path %}{{ site.atom_feed.path | relative_url }}{% else %}{{ '/feed.xml' | relative_url }}{% endif %}">RSS</a>
   </span>

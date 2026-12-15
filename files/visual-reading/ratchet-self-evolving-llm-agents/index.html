@@ -171,6 +171,7 @@ dialog#fig-lightbox::backdrop{background:rgba(0,0,0,.75)}
 #fig-lightbox-img{max-width:90vw;max-height:90vh;display:block;border-radius:var(--radius)}
 .lightbox-close{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.6);border:none;color:#fff;font-size:18px;cursor:pointer;display:grid;place-items:center}
 </style>
+<meta name="author" content="Yuteng Shen">
 </head>
 <body>
 
@@ -771,5 +772,6 @@ dialog#fig-lightbox::backdrop{background:rgba(0,0,0,.75)}
   var dlg = document.getElementById('fig-lightbox');
   if (dlg) dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
 </script>
+<script defer src="/assets/js/vr-nav.js"></script>
 </body>
 </html>
