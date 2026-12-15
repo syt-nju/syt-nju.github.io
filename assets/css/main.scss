@@ -295,6 +295,12 @@ button:focus-visible {
   margin: 0 0 16px;
 }
 
+.prose .section-more {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
 .prose h2 {
   margin: 40px 0 14px;
   font-size: 20px;
@@ -481,9 +487,51 @@ pre code {
 
 /* Visual Reading list (/visual-reading/) */
 
+.vr-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 16px;
+}
+
+.vr-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.vr-filter:hover {
+  color: var(--fg);
+  border-color: var(--border-strong);
+  background: var(--surface);
+}
+
+.vr-filter.is-active {
+  color: var(--fg);
+  border-color: var(--border-strong);
+  background: var(--surface);
+  font-weight: 500;
+}
+
+.vr-count {
+  color: var(--muted);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+}
+
 .prose .vr-list {
   list-style: none;
-  margin: 28px 0 0;
+  margin: 0;
   padding: 0;
   border-top: 1px solid var(--border);
 }
@@ -495,6 +543,10 @@ pre code {
   margin: 0;
   padding: 12px 0;
   border-bottom: 1px solid var(--border);
+}
+
+.prose .vr-item[hidden] {
+  display: none;
 }
 
 .vr-date {

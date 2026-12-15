@@ -1,18 +1,38 @@
 ---
 permalink: /
 title: "Yuteng Shen"
-excerpt: "Post-training algorithm engineer at Tencent FiT, working on high-traffic small models (reranking, tool calling), System One / Jev-like decision models, and agent RL."
+excerpt: "Post-training algorithm engineer at Tencent FiT, working on high-traffic small models, System One / Jev-like decision models, agent RL, and auto-research."
 author_profile: true
 classes: home
 ---
 
-I am a post-training algorithm engineer at Tencent FiT (Financial Technology), which I joined full-time after completing my B.Eng. in Artificial Intelligence at Nanjing University (2022–2026). Day to day, I mainly build small post-trained models—rerankers, entity retrieval, and tool-calling models—for high-traffic production pipelines. Because serving large traffic under tight latency budgets demands both strong semantic judgment and calibrated probabilities, my work naturally extends to **System One / Jev-like decision models** alongside multi-turn agent RL.
+I am a post-training algorithm engineer at Tencent FiT, working on high-traffic small models (reranking, entity retrieval, tool calling), System One / Jev-like decision models, and multi-turn agent RL.
 
-## Focus
+During my B.Eng. in Artificial Intelligence at Nanjing University, I spent 2022–2024 building a foundation in machine learning, got into post-training during my internship at Huawei, and have stayed focused on it ever since. I prefer thinking from concrete, real problems rather than starting from abstractions.
 
-- Small models for high-traffic production pipelines (reranking, entity retrieval, and tool calling)
-- System One / Jev-like decision models: post-training, calibration, and low-latency serving
-- Post-training RL algorithms and multi-turn agent training
+## What I'm Thinking About
+
+As AI gets stronger, I am increasingly focused on **auto-research**—using AI to explore solution spaces for real tasks far more efficiently (see my write-up on [Kev & experiment protocols](https://zhuanlan.zhihu.com/p/2110569161231431269) and the [`experiment-comparison`](https://github.com/syt-nju/my_cursor/tree/main/.agent/skills/experiment-comparison) workflow).
+
+My current bet is that **the highest-leverage human effort in solving a task belongs in iteratively building the verification and evaluation loop**: catching reward or metric hacking early, and steadily pulling proxy metrics closer to an often abstract real-world goal (genuine SOTA on the task). Alongside that, I keep thinking about how humans and AI should collaborate to do better research and solve hard problems.
+
+## Selected Writing
+
+- **[做业务和做学术的差别](https://zhuanlan.zhihu.com/p/2015533502347625010)** *(Mar 2026)* — Controlled ablations vs. end-to-end product metrics.
+- **[工作价值观 v.s. 学生价值观](https://zhuanlan.zhihu.com/p/1982479217628299773)** *(Dec 2025)* — Shifting priorities after moving from campus into industry.
+- **[开源 Jev-like 方案 Kev：架构、训练校准与实验设计](https://zhuanlan.zhihu.com/p/2110569161231431269)** *(Nov 2026)* — Probing Jev, Kev's bilinear pointer design, calibration ablations, and auto-research protocols.
+- **[为什么在线 RFT 达不到 RLVR 的效果？负样本是关键](https://zhuanlan.zhihu.com/p/1941603697311342965)** *(Aug 2025)* — Why online RFT overfits positives while RLVR relies on negative samples to generalize.
+
+<p class="section-more">860+ followers and 550k+ reads on Zhihu. <a href="{{ '/writing/' | relative_url }}">All writing &rarr;</a></p>
+
+## Visual Reading
+
+- **[Kev 和 AutoJev 怎么把一个 decoder 改成 Jev]({{ '/files/visual-reading/kev-autojev-decoder-to-jev/' | relative_url }})** — Converting a decoder LLM into a System One decision model.
+- **[Qwen3.5 / 3.8 的 3:1 Gated DeltaNet 混合架构到底怎么算]({{ '/files/visual-reading/qwen35-gated-deltanet/' | relative_url }})** — Step-by-step math of hybrid linear and full attention.
+- **[RLVR 的「100% 错标也能学」为什么站不住脚]({{ '/files/visual-reading/noisy-data-destructive-rlvr/' | relative_url }})** — Why noisy labels break RLVR beyond surface formatting gains.
+- **[Anthropic 怎么设计长程编码 Harness]({{ '/files/visual-reading/anthropic-harness-design/' | relative_url }})** — How verifier loops and harness structure keep long-horizon agents on track.
+
+<p class="section-more">Standalone interactive HTML breakdowns of papers and engineering blogs. <a href="{{ '/visual-reading/' | relative_url }}">All {{ site.data.visual_reading.entries | size }} visualizations &rarr;</a></p>
 
 ## Experience
 
@@ -27,15 +47,9 @@ I am a post-training algorithm engineer at Tencent FiT (Financial Technology), w
 
 - **DeepSeek-R1 Reproduction**: Introduced DAPO and a high-reward-variance dynamic prompt sampler into the internal RL training framework to mitigate mid-training collapse, extending stable training steps by roughly one third.
 
-## Selected Projects & Open Source
+## Selected Projects
 
-- **[jev](https://github.com/syt-nju/jev)**: Evaluation suite, Chinese transfer experiments, autoresearch fine-tuning protocol, and P800 `vLLM-Kunlun` serving plugin for System One / Kev decision models.
-- **[my_cursor](https://github.com/syt-nju/my_cursor)**: Shared Cursor / Claude Code agent workflows, including `blog-to-html` (powering [Visual Reading](/visual-reading/)) and the `experiment-comparison` skill.
-- **[Slay2Agent](https://github.com/syt-nju/Slay2Agent)**: Train-free LLM agent with three-layer offline-updated memory for *Slay the Spire 2*.
-- **Upstream PRs (2025)**: Merged fixes in [`verl#3034`](https://github.com/verl-project/verl/pull/3034) *(Aug 2025)* and [`TRL#3336`](https://github.com/huggingface/trl/pull/3336) *(Apr 2025)*. More details on [Projects](/projects/).
+- **[jev](https://github.com/syt-nju/jev)** — Evaluation suite, Chinese transfer experiments, auto-research fine-tuning protocol, and P800 `vLLM-Kunlun` serving plugin for System One / Kev decision models.
+- **[my_cursor](https://github.com/syt-nju/my_cursor)** — Shared Cursor / Claude Code agent workflows, including `blog-to-html` (powering [Visual Reading]({{ '/visual-reading/' | relative_url }})) and the `experiment-comparison` skill.
 
-## Writing & Notes
-
-- **[Writing](/writing/)**: Curated Chinese technical posts (860+ followers, 550k+ reads) covering System One / Kev, RL algorithms, and training frameworks.
-- **[Visual Reading](/visual-reading/)**: Standalone interactive HTML breakdowns of papers and engineering blogs.
-- **[Reading List](/reading-list/)**: Original papers and blogs worth revisiting.
+<p class="section-more"><a href="{{ '/projects/' | relative_url }}">More projects &amp; upstream PRs &rarr;</a></p>

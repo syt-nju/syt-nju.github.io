@@ -1,5 +1,5 @@
 # Visualized paper/blog reading entries.
-# Each entry becomes a card on /visual-reading/.
+# Each entry becomes a row on /visual-reading/.
 # Keep newest first (the publish command prepends).
 #
 # Fields:
@@ -9,187 +9,226 @@
 #   date        : YYYY-MM-DD, used for sorting and display
 #   source_type : "paper" | "blog"  (optional, drives the tag)
 #   source_url  : link to the original paper/blog (optional)
+#   topic       : "Agent" | "RL" | "Architecture" | "Inference"  (optional, drives topic filter)
 entries:
   - slug: qwen35-gated-deltanet
     title: "Qwen3.5 / 3.8 的 3:1 Gated DeltaNet 混合架构到底怎么算"
     date: 2026-11-26
     source_type: paper
     source_url: "https://arxiv.org/abs/2412.06464"
+    topic: Architecture
   - slug: kev-inference-acceleration
     title: "kev 推理加速"
     date: 2026-11-23
     source_type: blog
     source_url: "https://github.com/jaredpalmer/kev"
+    topic: Inference
   - slug: kev-autojev-decoder-to-jev
     title: "Kev 和 AutoJev 怎么把一个 decoder 改成 Jev"
     date: 2026-11-12
     source_type: blog
     source_url: "https://github.com/jaredpalmer/kev"
+    topic: Architecture
   - slug: laya-overview
     title: "Laya 速览"
     date: 2026-10-21
     source_type: blog
     source_url: "https://github.com/NandhaKishorM/laya"
+    topic: Architecture
   - slug: deepseek-v4-1-flash-ced
     title: "DeepSeek-V4.1-Flash 为什么读输入 8B、写输出 16B"
     date: 2026-10-02
     source_type: paper
     source_url: "https://arxiv.org/abs/2609.19969"
+    topic: Architecture
   - slug: codex-context-management
     title: "Codex 怎么用 token budget 和 new_context 跨窗口接力"
     date: 2026-09-11
     source_type: blog
     source_url: "https://github.com/openai/codex/releases/tag/rust-v0.153.0"
+    topic: Agent
   - slug: noisy-data-destructive-rlvr
     title: "RLVR 的「100% 错标也能学」为什么站不住脚"
     date: 2026-09-07
     source_type: paper
     source_url: "https://arxiv.org/abs/2603.16140"
+    topic: RL
   - slug: jpt-just-pass-twice-ner
     title: "JPT：把输入抄两遍，让因果 LLM 做判别式 NER"
     date: 2026-09-01
     source_type: paper
     source_url: "https://aclanthology.org/2026.acl-long.526.pdf"
+    topic: Architecture
   - slug: ace-agentic-context-engineering
     title: "ACE：prompt/skill 细粒度修改"
     date: 2026-08-05
     source_type: paper
     source_url: "https://arxiv.org/abs/2510.04618"
+    topic: Agent
   - slug: muse-autoskill
     title: "MUSE 怎么把一次成功做成可验证、可复用的 Agent 技能"
     date: 2026-08-04
     source_type: paper
     source_url: "https://arxiv.org/abs/2605.27366"
+    topic: Agent
   - slug: verl-v1-mainline-pipeline
     title: "verl 0.8.0：主线 pipeline 改了什么？"
     date: 2026-07-14
     source_type: blog
+    topic: RL
   - slug: moe-fused-config
     title: "vLLM 起 MoE 那句 Using default MoE config 到底慢多少"
     date: 2026-07-07
     source_type: blog
+    topic: Inference
   - slug: multimodal-tokenization
     title: "多模态模型怎么把图像 / 视频 / 语音打成 token"
     date: 2026-06-30
     source_type: blog
+    topic: Architecture
   - slug: supo-summarization-rl
     title: "SUPO 怎么用端到端摘要把多轮 RL 训出固定窗口"
     date: 2026-06-30
     source_type: paper
     source_url: "https://arxiv.org/abs/2510.06727"
+    topic: RL
   - slug: openthoughts-agent-data-recipes
     title: "OpenThoughts-Agent 把 agent 训练数据黑盒拆成开源配方"
     date: 2026-06-26
     source_type: paper
     source_url: "https://arxiv.org/abs/2606.24855"
+    topic: RL
   - slug: quest-synthetic-deep-research-agents
     title: "QUEST 怎么用 8K 合成 Rubric Tree 训出通用 deep research agent"
     date: 2026-06-24
     source_type: paper
     source_url: "https://arxiv.org/abs/2605.24218"
+    topic: RL
   - slug: ratchet-self-evolving-llm-agents
     title: "Ratchet 自进化 agent 经验手册到底哪些管理动作不能少"
     date: 2026-06-04
     source_type: paper
     source_url: "https://arxiv.org/abs/2605.22148"
+    topic: Agent
   - slug: nudgerl-self-distillation-rl
     title: "NudgeRL self-distillation 和 RL 的巧妙结合"
     date: 2026-05-25
     source_type: paper
     source_url: "https://arxiv.org/abs/2605.15726"
+    topic: RL
   - slug: agent-memory-survey
     title: "Agent memory 调研"
     date: 2026-05-21
     source_type: paper
     source_url: "https://arxiv.org/abs/2604.08224"
+    topic: Agent
   - slug: eagle-series-inference-acceleration
     title: "EAGLE 系列怎么一步步把 LLM 推理加速做到 6.5x"
     date: 2026-05-14
     source_type: paper
     source_url: "https://arxiv.org/abs/2503.01840"
+    topic: Inference
   - slug: skill0-internalization
     title: "Skill0 怎么用 RL 把 Agent 技能内化到模型参数里"
     date: 2026-05-13
     source_type: paper
     source_url: "https://arxiv.org/abs/2604.02268"
+    topic: RL
   - slug: alphaevolve-auto-algorithm-discovery
     title: "AlphaEvolve: LLM based 算法自动改进(auto research)"
     date: 2026-05-13
     source_type: paper
     source_url: "https://arxiv.org/abs/2506.13131"
+    topic: Agent
   - slug: mimo-mtp-swa-not-mla
     title: "MiMo 为什么选 MTP 和更高 SWA 比例而不是 MLA"
     date: 2026-05-13
     source_type: paper
     source_url: "https://arxiv.org/abs/2601.02780"
+    topic: Architecture
   - slug: rope-rotary-position-embedding
     title: "RoPE 介绍"
     date: 2026-05-13
     source_type: paper
     source_url: "https://arxiv.org/abs/2104.09864"
+    topic: Architecture
   - slug: post-training-distributional-view
     title: "用分布几何看 SFT、RL、OPD 三种 post-training 怎么推模型"
     date: 2026-05-11
     source_type: blog
     source_url: "https://nrehiew.github.io/blog/sft_rl_opd/"
+    topic: RL
   - slug: deepseek-v2-mla
     title: "MLA · 把 KV cache 联合压成一个 latent 向量"
     date: 2026-05-11
     source_type: paper
     source_url: "https://arxiv.org/abs/2405.04434"
+    topic: Architecture
   - slug: agent-understanding-user
     title: "构造一个更懂用户的 Agent System · 三层设计"
     date: 2026-05-09
     source_type: blog
+    topic: Agent
   - slug: hermes-agent-memory
     title: "Hermes Agent 的记忆机制 · 双层结构与冻结快照"
     date: 2026-05-08
     source_type: blog
     source_url: "https://github.com/NousResearch/hermes-agent"
+    topic: Agent
   - slug: anthropic-skills
     title: "Anthropic Skills"
     date: 2026-05-08
     source_type: blog
     source_url: "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills"
+    topic: Agent
   - slug: manus-context-engineering
     title: "Manus 上下文工程 · 重写 4 次 Agent 框架的 6 条经验"
     date: 2026-05-08
     source_type: blog
     source_url: "https://medium.com/@peakji/context-engineering-for-ai-agents-lessons-from-building-manus-71883f0a67f2"
+    topic: Agent
   - slug: anthropic-effective-context-engineering
     title: "Context Engineering by Anthropic"
     date: 2026-05-07
     source_type: blog
     source_url: "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+    topic: Agent
   - slug: anthropic-three-recent-issues
     title: "三个 bug 同时撞在一起 · Anthropic 的 Claude 质量下降复盘"
     date: 2026-05-07
     source_type: blog
     source_url: "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
+    topic: Inference
   - slug: anthropic-harness-design
     title: "Anthropic 怎么设计长程编码 Harness"
     date: 2026-05-06
     source_type: blog
     source_url: "https://www.anthropic.com/engineering/harness-design-long-running-apps"
+    topic: Agent
   - slug: verl-rank-mesh
     title: "verl 在训练的时候，发生了什么？"
     date: 2026-04-30
     source_type: blog
+    topic: RL
   - slug: rlvr-off-principal-updates
     title: "RLVR 的参数更新大多落在非主成分方向"
     date: 2026-04-30
     source_type: paper
     source_url: "https://arxiv.org/abs/2511.08567"
+    topic: RL
   - slug: verl-batch-balance-dynamic-bsz
     title: "verl 的 batch 分发机制：balance batch 和 dynamic bsz"
     date: 2026-04-29
     source_type: blog
+    topic: RL
   - slug: deepseek-v4-report
     title: "DeepSeek-V4 Report"
     date: 2026-04-28
     source_type: paper
+    topic: Architecture
   - slug: anthropic-multi-agent-research-system
     title: "Anthropic 怎么构建 multi-agent research system"
     date: 2026-04-23
     source_type: blog
     source_url: "https://www.anthropic.com/engineering/multi-agent-research-system"
+    topic: Agent

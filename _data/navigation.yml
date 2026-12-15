@@ -1,8 +1,5 @@
-# main links links
+# main links
 main:
-  - title: "Home"
-    url: /
-
   - title: "Projects"
     url: /projects/
 
